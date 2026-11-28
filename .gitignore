@@ -1,1 +1,37 @@
 dist/*.zip
+
+# --- gh-private-migrate ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+id_ed25519_mikrotik
+cameras.json
+TEST_CREDENTIALS.md
+secret.key
+dashboard_auth.txt
+*.db
+*.db-wal
+*.db-shm
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.pio/
+*.pt
+.logs/
+*.log
+.DS_Store
+*.egg-info/
+dist/
+build/
+
+# --- project extras ---
+claude--*
